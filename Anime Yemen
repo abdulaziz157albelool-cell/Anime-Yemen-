@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>موقعي للأنمي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌸 عالم الأنمي</h1>
+</header>
+
+<section class="add-anime">
+  <input type="text" id="animeName" placeholder="اسم الأنمي">
+  <input type="file" id="animeImage" accept="image/*">
+  <button onclick="addAnime()">إضافة</button>
+</section>
+
+<section class="anime-list" id="animeList">
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
